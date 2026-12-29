@@ -23,9 +23,9 @@ Our equipment already treats palm oil mill effluent at [Keningau Palm Oil Mill (
 
 Visits like this help us understand what plants in Sabah deal with day to day. See the full range on our [products page](/products/).
 
-## Lunch at the farm
+## Lunch at the fish pond
 
-After the visit, the group had lunch at the **Yun Fook cattle farm** and took a photo together under the Eco Yap Animal Kingdom sign.
+After the visit, the group had lunch at **Datuk Yap Yun Fook Agudon Fish Pond** and took a photo together.
 
 ![](/images/events/yimei-visits-jpp-sabah-sewage-treatment-plant-in-keningau/photo-3.jpg)
 
